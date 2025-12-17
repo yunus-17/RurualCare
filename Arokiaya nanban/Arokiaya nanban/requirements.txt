@@ -1,0 +1,5 @@
+streamlit
+speech_recognition
+pyaudio
+python-dotenv
+google-generativeai

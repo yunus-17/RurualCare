@@ -1,0 +1,163 @@
+/* Location Permission Modal Styles */
+.location-permission-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.location-permission-content {
+  background: white;
+  border-radius: 20px;
+  padding: 2rem;
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  animation: slideInUp 0.3s ease-out;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.location-permission-header {
+  margin-bottom: 2rem;
+}
+
+.location-icon {
+  color: #059669;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: center;
+}
+
+.location-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+}
+
+.location-subtitle {
+  font-size: 1rem;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.location-benefits {
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.benefit-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  padding: 0.5rem;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.benefit-icon {
+  color: #059669;
+  flex-shrink: 0;
+}
+
+.benefit-item .tamil-text {
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.location-error {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #fee2e2;
+  color: #f87171;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  border: 1px solid #fecaca;
+}
+
+.location-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.location-actions .btn {
+  width: 100%;
+  justify-content: center;
+}
+
+.location-privacy {
+  padding-top: 1rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.privacy-text {
+  font-size: 0.8rem;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .location-permission-content {
+    padding: 1.5rem;
+    margin: 1rem;
+  }
+  
+  .location-title {
+    font-size: 1.25rem;
+  }
+  
+  .location-subtitle {
+    font-size: 0.9rem;
+  }
+  
+  .benefit-item {
+    padding: 0.4rem;
+  }
+  
+  .benefit-item .tamil-text {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .location-permission-content {
+    padding: 1rem;
+  }
+  
+  .location-icon svg {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .location-title {
+    font-size: 1.1rem;
+  }
+  
+  .location-subtitle {
+    font-size: 0.85rem;
+  }
+}
